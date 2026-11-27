@@ -13,7 +13,7 @@ Here you can find a few projects that might be interesting:
 * Show weather in tray: https://github.com/sigmaray/ts-electron-tray-weather
 * RSS reader with web UI: https://github.com/sigmaray/go-rss-ui
 
-Old, no longer relevant:
+Old, no longer relevant (pre-vibe coding era):
 * ~Snake game in Ruby (curses, gtk, swing, web): https://github.com/sigmaray/ruby-snake~
 * ~Clojure program that shows current temperature inside tray icon: https://github.com/sigmaray/clojure-weather~
 * ~Snake game implemented in PyQT: https://github.com/sigmaray/pyqtsnake~
