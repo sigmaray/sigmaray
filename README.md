@@ -10,6 +10,7 @@ Here you can find a few projects that might be interesting:
 * Cross-platform alarm app: https://github.com/sigmaray/ts-electron-tray-alarm
 * Timer app: https://github.com/sigmaray/ts-electron-tray-timer
 * Stopwatch: https://github.com/sigmaray/ts-electron-tray-stopwatch
+* Show weather in tray: https://github.com/sigmaray/ts-electron-tray-weather
 * RSS reader with web UI: https://github.com/sigmaray/go-rss-ui
 
 Old, no longer relevant:
