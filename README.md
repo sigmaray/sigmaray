@@ -6,15 +6,16 @@
 I'm Ruby on Rails and Go developer. In my spare time I do programming experiments.
 
 Here you can find a few projects that might be interesting:
-* Web application for personal task management: https://github.com/sigmaray/mytodo
-* Cross-platform alarm app: https://github.com/sigmaray/ts-electron-tray-alarm
-* Timer app: https://github.com/sigmaray/ts-electron-tray-timer
-* Stopwatch: https://github.com/sigmaray/ts-electron-tray-stopwatch
-* Show weather in tray: https://github.com/sigmaray/ts-electron-tray-weather
-* HTTP/HTTPS uptime monitoring: https://github.com/sigmaray/go-uptime
+* Web application for personal task management: https://github.com/sigmaray/mytodo [TypeScript]
+* Cross-platform alarm app: https://github.com/sigmaray/ts-electron-tray-alarm [TypeScript, Electron]
+* Timer app: https://github.com/sigmaray/ts-electron-tray-timer [TypeScript, Electron]
+* Stopwatch: https://github.com/sigmaray/ts-electron-tray-stopwatch [TypeScript, Electron]
+* Show weather in tray: https://github.com/sigmaray/ts-electron-tray-weather [TypeScript, Electron]
+* HTTP/HTTPS uptime monitoring: https://github.com/sigmaray/go-uptime [Go]
+* Cross-platform Subway Surfers clone: https://github.com/sigmaray/c-subway [C]
 
 Less interesting:
-* RSS reader with web UI: https://github.com/sigmaray/go-rss-ui
+* RSS reader with web UI: https://github.com/sigmaray/go-rss-ui [Go]
 
 Old, no longer relevant (pre-vibe coding era):
 * ~Snake game in Ruby (curses, gtk, swing, web): https://github.com/sigmaray/ruby-snake~
