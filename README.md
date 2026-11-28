@@ -11,6 +11,9 @@ Here you can find a few projects that might be interesting:
 * Timer app: https://github.com/sigmaray/ts-electron-tray-timer
 * Stopwatch: https://github.com/sigmaray/ts-electron-tray-stopwatch
 * Show weather in tray: https://github.com/sigmaray/ts-electron-tray-weather
+* HTTP/HTTPS uptime monitoring: https://github.com/sigmaray/go-uptime
+
+Less interesting:
 * RSS reader with web UI: https://github.com/sigmaray/go-rss-ui
 
 Old, no longer relevant (pre-vibe coding era):
