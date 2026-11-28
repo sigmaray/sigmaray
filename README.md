@@ -6,12 +6,12 @@
 I'm Ruby on Rails and Go developer. In my spare time I do programming experiments.
 
 Here you can find a few projects that might be interesting:
-* Web application for personal task management: https://github.com/sigmaray/mytodo [TypeScript]
+* Web application for personal task management: https://github.com/sigmaray/mytodo [TypeScript, React, PostgreSQL]
 * Cross-platform alarm app: https://github.com/sigmaray/ts-electron-tray-alarm [TypeScript, Electron]
 * Timer app: https://github.com/sigmaray/ts-electron-tray-timer [TypeScript, Electron]
 * Stopwatch: https://github.com/sigmaray/ts-electron-tray-stopwatch [TypeScript, Electron]
 * Show weather in tray: https://github.com/sigmaray/ts-electron-tray-weather [TypeScript, Electron]
-* HTTP/HTTPS uptime monitoring: https://github.com/sigmaray/go-uptime [Go]
+* HTTP/HTTPS uptime monitoring: https://github.com/sigmaray/go-uptime [Go, Gin, PostgreSQL]
 * Cross-platform Subway Surfers clone: https://github.com/sigmaray/c-subway [C]
 
 Less interesting:
